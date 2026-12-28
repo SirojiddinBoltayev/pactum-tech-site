@@ -1,29 +1,41 @@
 {
- "_izoh": "UZ Cars Parking radiosi (Radio.cs). Yangi qo'shiq: .ogg faylni shu papkaga qo'shing va shu ro'yxatga qator yozing — o'yin yangilanishi shart emas. Faylni ALMASHTIRSANGIZ url oxiridagi ?v= raqamini oshiring (Cloudflare eski nusxani keshlaydi).",
- "qoshiqlar": [
-  {
-   "id": "gaz-bos",
-   "nomi": "Gaz Bos",
-   "url": "https://pactum-tech.uz/radio/gaz-bos.ogg?v=2",
-   "hajm": 2923561
-  },
-  {
-   "id": "natija-gapiradi",
-   "nomi": "Natija Gapiradi",
-   "url": "https://pactum-tech.uz/radio/natija-gapiradi.ogg?v=2",
-   "hajm": 3097974
-  },
-  {
-   "id": "toshkent-kechasi",
-   "nomi": "Toshkent Kechasi",
-   "url": "https://pactum-tech.uz/radio/toshkent-kechasi.ogg?v=2",
-   "hajm": 3110584
-  },
-  {
-   "id": "yollar",
-   "nomi": "Yo'llar, yo'llar",
-   "url": "https://pactum-tech.uz/radio/yollar.ogg?v=2",
-   "hajm": 2594075
-  }
- ]
+    "_izoh":  "UZ Cars Parking radiosi (Radio.cs). Yangi qo\u0027shiq: .ogg faylni shu papkaga qo\u0027shing va shu ro\u0027yxatga qator yozing — o\u0027yin yangilanishi shart emas. Faylni ALMASHTIRSANGIZ url oxiridagi ?v= raqamini oshiring (Cloudflare eski nusxani keshlaydi).",
+    "qoshiqlar":  [
+                      {
+                          "id":  "gaz-bos",
+                          "nomi":  "Gaz Bos",
+                          "url":  "https://pactum-tech.uz/radio/gaz-bos.ogg?v=2",
+                          "hajm":  2923561
+                      },
+                      {
+                          "id":  "natija-gapiradi",
+                          "nomi":  "Natija Gapiradi",
+                          "url":  "https://pactum-tech.uz/radio/natija-gapiradi.ogg?v=2",
+                          "hajm":  3097974
+                      },
+                      {
+                          "id":  "toshkent-kechasi",
+                          "nomi":  "Toshkent Kechasi",
+                          "url":  "https://pactum-tech.uz/radio/toshkent-kechasi.ogg?v=2",
+                          "hajm":  3110584
+                      },
+                      {
+                          "id":  "yollar",
+                          "nomi":  "Yo\u0027llar, yo\u0027llar",
+                          "url":  "https://pactum-tech.uz/radio/yollar.ogg?v=2",
+                          "hajm":  2594075
+                      },
+                      {
+                          "id":  "orqaga",
+                          "nomi":  "Orqaga",
+                          "url":  "https://pactum-tech.uz/radio/orqaga.ogg?v=1",
+                          "hajm":  2278853
+                      },
+                      {
+                          "id":  "shoshilmayman",
+                          "nomi":  "Shoshilmayman",
+                          "url":  "https://pactum-tech.uz/radio/shoshilmayman.ogg?v=1",
+                          "hajm":  902116
+                      }
+                  ]
 }
